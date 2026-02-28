@@ -126,6 +126,3 @@ Possible enhancements include:
 * Adding response curves for spend optimization
 * Building an interactive dashboard for marketing planning
 
----
-
-If you want, I can also help you make a **really strong LinkedIn post announcing this project**, which helps a lot if you're trying to showcase analytics work.
